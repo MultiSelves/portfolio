@@ -582,3 +582,30 @@ body{
   transform: translate(-50%, 0);
   pointer-events: auto;
 }
+/* Experience section styling */
+#experience {
+  color: white;
+  margin-top: 40px;
+}
+
+.experience-item {
+  background-color: #0b0b0b;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+/* Hover effect */
+.experience-item:hover {
+  background-color: #007bff;
+  color: #fff;
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+/* Internship-specific styling */
+.internship {
+  border-left: 4px solid #007bff;
+}
