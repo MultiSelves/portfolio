@@ -609,3 +609,14 @@ body{
 .internship {
   border-left: 4px solid #007bff;
 }
+
+.cert-link-card{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.cert-link-card:hover .cert{
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
