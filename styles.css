@@ -620,3 +620,16 @@ body{
     transform: translateY(-3px);
     transition: 0.3s ease;
 }
+.cert-link{
+  text-decoration: none;
+  color: inherit;
+}
+
+.cert-link:hover{
+  text-decoration: none;
+  color: inherit;
+}
+
+.cert-link *{
+  text-decoration: none !important;
+}
